@@ -1,0 +1,18 @@
+#Sample Visualizations of a single dataset
+
+= Introduction to Visualizing Triplifier Data =
+
+To illustrate what data looks like after triplifying, we have provided the following example dataset and accompanying visualizations based on the Henderson Field Notebook Dataset.  The abbreviated dataset is limited to 1 row so content can be visualized in graphical form, which would be impossible to understand visually with 1000 rows.   The user can explore the content below and find additional information on working with triplifier output data at [WhatCanIDoWithMyData here].
+
+== Abbreviated Dataset (1 row) ==
+
+  * [http://biscicol.org/triplifier/sampledata/henderson/henderson-short.pdf Henderson PDF file] which contains all relevant class level relations and an abbreviated set of properties.
+  * [http://biscicol.org/triplifier/sampledata/henderson/henderson-short.jpg Henderson JPG file] which is the same image as the PDF file above.
+  * [http://biscicol.org/triplifier/sampledata/henderson/henderson-short.dot Henderson DOT file] for viewing with [http://www.graphviz.org/ GraphViz]
+  * [http://biscicol.org/triplifier/sampledata/henderson/henderson-short.nt Henderson N-Triple file] for use with SPARQL processors
+  * [http://biscicol.org/triplifier/sampledata/henderson/henderson-short.vpk Henderson VUE package] for viewing with [http://vue.tufts.edu/ Visual Understanding Environment], containing all relevant class level relations and an abbreviated set of properties.
+  * [http://biscicol.org/triplifier/sampledata/henderson/henderson-short.zip Henderson Darwin Core Archive Zip file] which can be downloaded and run through the triplifier
+
+== Full Dataset (1069 rows) ==
+  * [http://biscicol.org/triplifier/sampledata/henderson/henderson.nt Henderson N-Triple file] for use with SPARQL processors
+  * [http://biscicol.org/triplifier/sampledata/henderson/henderson.zip Henderson Darwin Core Archive Zip file] which can be downloaded and run through the triplifier
