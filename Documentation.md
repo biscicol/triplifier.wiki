@@ -1,4 +1,4 @@
-#Top-level Triplifier documentation page
+#Triplifier documentation page
 
 = Triplifier documentation =
 
